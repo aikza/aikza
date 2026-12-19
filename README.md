@@ -13,8 +13,6 @@
   </a>
 </p>
 
----
-
 ### About Me
 
 I'm interested in software development, technology and understanding how technology and computers work on the inside.
@@ -23,7 +21,7 @@ I usually make small projects but hope to someday make something big that people
 
 ### Languages
 
-<p align="left">
+<p align="center">
   <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript">
     <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" width="40" height="40" alt="JavaScript">
   </a>
@@ -41,6 +39,4 @@ I usually make small projects but hope to someday make something big that people
   </a>
 </p>
 
----
-
-<h1 align="center">📎</h1>
+<h1 align="center">Clippy > 📎</h1>
