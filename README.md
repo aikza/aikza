@@ -19,22 +19,20 @@ I'm interested in software development, technology and understanding how technol
 
 I usually make small projects but hope to someday make something big that people would use.
 
-### Languages
-
 <p align="center">
-  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript">
+  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" style="text-decoration:none;">
     <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" width="40" height="40" alt="JavaScript">
-  </a>
-  <a href="https://kotlinlang.org/">
+  </a>&nbsp;
+  <a href="https://kotlinlang.org/" style="text-decoration:none;">
     <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/kotlin/kotlin-original.svg" width="40" height="40" alt="Kotlin">
-  </a>
-  <a href="https://www.python.org/">
+  </a>&nbsp;
+  <a href="https://www.python.org/" style="text-decoration:none;">
     <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" width="40" height="40" alt="Python">
-  </a>
-  <a href="https://learn.microsoft.com/en-us/dotnet/csharp/">
+  </a>&nbsp;
+  <a href="https://learn.microsoft.com/en-us/dotnet/csharp/" style="text-decoration:none;">
     <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg" width="40" height="40" alt="C#">
-  </a>
-  <a href="https://www.java.com/">
+  </a>&nbsp;
+  <a href="https://www.java.com/" style="text-decoration:none;">
     <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" width="40" height="40" alt="Java">
   </a>
 </p>
